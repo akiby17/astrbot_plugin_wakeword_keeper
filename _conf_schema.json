@@ -1,0 +1,55 @@
+{
+  "enabled": {
+    "description": "启用插件",
+    "type": "bool",
+    "default": true,
+    "hint": "关闭后不会修改 LLM 请求。"
+  },
+  "wake_words": {
+    "description": "需要保留的唤醒词",
+    "type": "list",
+    "default": [
+      "hina"
+    ],
+    "hint": "请同时在 AstrBot 的全局唤醒词中配置相同词语。支持多个唤醒词。"
+  },
+  "case_sensitive": {
+    "description": "区分大小写",
+    "type": "bool",
+    "default": false,
+    "hint": "关闭时 Hina、hina、HINA 会视作同一个唤醒词。"
+  },
+  "restore_mode": {
+    "description": "恢复模式",
+    "type": "string",
+    "default": "prefix_only",
+    "options": [
+      "prefix_only",
+      "original_message"
+    ],
+    "hint": "prefix_only：只补回唤醒词，推荐；original_message：恢复整条原始文本。"
+  },
+  "spacing_mode": {
+    "description": "唤醒词与正文之间的空格",
+    "type": "string",
+    "default": "original",
+    "options": [
+      "original",
+      "space",
+      "none"
+    ],
+    "hint": "original 保留原文空格；space 强制一个空格；none 不加空格。"
+  },
+  "preserve_slash_prefixes": {
+    "description": "允许保留以 / 开头的唤醒词",
+    "type": "bool",
+    "default": false,
+    "hint": "通常不建议开启，避免把普通命令前缀送进 LLM。"
+  },
+  "debug_log": {
+    "description": "输出调试日志",
+    "type": "bool",
+    "default": false,
+    "hint": "排障时开启。"
+  }
+}
