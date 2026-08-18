@@ -5,7 +5,7 @@ desc: |
   当角色名或昵称被用作 AstrBot 唤醒词时，AstrBot 可能在触发后将其从当前消息中剥离。
   本插件会在 LLM 请求发出前自动恢复用户配置的唤醒词。
   支持私聊、群聊和多个自定义唤醒词。
-version: 1.0.0
+version: 1.0.1
 author: akiby17
 repo: https://github.com/akiby17/astrbot_plugin_wakeword_keeper
 astrbot_version: ">=4.17,<5"
